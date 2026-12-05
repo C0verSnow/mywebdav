@@ -1,0 +1,22 @@
+# Copy this file to .dev.vars for local testing with `npm run dev`.
+# NEVER commit .dev.vars or real credentials to Git.
+
+# Required: Google Cloud OAuth 2.0 Desktop App credentials + rclone refresh token
+CLIENT_ID="your-client-id.apps.googleusercontent.com"
+CLIENT_SECRET="GOCSPX-your-client-secret"
+REFRESH_TOKEN="1//your-refresh-token"
+
+# Required: WebDAV Basic Auth accounts (JSON object: {"username":"password"})
+# Also supports "user:pass" or "user1:pass1,user2:pass2" shorthand.
+USERS='{"admin":"change-this-strong-password"}'
+
+# Optional: Limit WebDAV root to a specific Google Drive folder ID (recommended for security).
+# Leave as "root" or omit to expose the entire My Drive.
+ROOT_ID="root"
+
+# Optional: WebDAV mount path prefix. Default is "/" (works directly in Clash Mi).
+# Example: "/dav/"
+PATH="/"
+
+# Optional: Display name for Basic Auth realm and browser directory index.
+NAME="My WebDAV"
