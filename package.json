@@ -1,0 +1,23 @@
+{
+  "name": "mywebdav",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Cloudflare Worker bridging Google Drive API to a standard WebDAV server (Clash Mi & WebDAV client compatible)",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "build": "esbuild src/index.ts --bundle --format=esm --target=es2022 --platform=neutral --main-fields=module,main --outfile=dist/worker.js",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "verify:live": "node scripts/verify-webdav.mjs"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261201.1",
+    "esbuild": "^0.28.2",
+    "typescript": "^5.8.3",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.171.0"
+  }
+}

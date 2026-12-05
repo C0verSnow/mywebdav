@@ -1,0 +1,17 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "mywebdav",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-04-15",
+  "workers_dev": true,
+  "observability": {
+    "enabled": true
+  }
+  // Optional: bind a KV namespace named "KV" to cache Drive metadata across isolates.
+  // "kv_namespaces": [
+  //   {
+  //     "binding": "KV",
+  //     "id": "your-kv-namespace-id"
+  //   }
+  // ]
+}
